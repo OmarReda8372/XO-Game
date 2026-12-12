@@ -1,0 +1,26 @@
+# Window
+WIDTH = 600
+HEIGHT = 700
+FPS = 60
+
+# Board
+BOARD_SIZE = 3
+CELL_SIZE = 180
+BOARD_X = 30
+BOARD_Y = 30
+
+# Colors
+BG = (20, 25, 45)
+BOARD_COLOR = (35, 45, 75)
+WHITE = (255, 255, 255)
+BLUE = (50, 160, 255)
+RED = (255, 75, 85)
+GREEN = (60, 220, 140)
+GRAY = (150, 160, 180)
+
+# Game
+EMPTY = None
+P1 = "X"
+P2 = "O"
+
+TEXT_COLOR = WHITE
